@@ -1,6 +1,6 @@
 # Estudos de Git e GitHub
 
-Meu objetivo é aprender controle de versões e colaboração em projetos back-End.
+Meu objetivo é aprender Git para trabalhar em equipe e desenvolver projetos profissionais.
 
 ## Funcionalidades
 

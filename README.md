@@ -5,3 +5,10 @@ Meu objetivo é aprender Git para trabalhar em equipe e desenvolver projetos pro
 ## Funcionalidades
 
 - Cadastro de produtos
+
+- ## Tecnologias e ferramentas
+
+- Git
+- GitHub
+- Visual Studio Code
+- PowerShell
